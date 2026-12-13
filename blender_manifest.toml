@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "rig_spreadsheet"
+version = "0.11.1"
+name = "Rig Spreadsheet"
+tagline = "Spreadsheet editor for animated rig controls"
+maintainer = "Vanchu Prince"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Vanchu Prince"]
