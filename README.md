@@ -104,3 +104,6 @@ Right-click a cell with a magenta dot > **Hidden keys**. Each key has **Edit** (
 ## Known limits
 
 Changes made outside the spreadsheet are not recorded. Reset of normal cells restores values, not curve handles. History is kept by object and channel name, so renaming or switching actions can affect Reset.
+
+
+<img width="1919" height="1027" alt="spreadsheetScreenshot 2026-12-13 205150" src="https://github.com/user-attachments/assets/a98ec968-12b4-4c46-957b-e7df9553b5e2" />
